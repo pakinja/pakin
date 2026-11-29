@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="article:modified_time" content="2026-11-29T11:47:43-06:00" />
+    <meta property="article:modified_time" content="2026-11-29T11:55:54-06:00" />
 
     <!-- Preconnect -->
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
@@ -177,7 +177,7 @@
         "description": "Genera-Busca tus combinaciones para Gana Gato en la base de datos con todas las combinaciones",
         "url": "https://pakin.lat/gana-gato/generador",
         "datePublished": "2017-02-05T08:00:00-06:00",
-        "dateModified": "2026-11-29T11:47:43-06:00",
+        "dateModified": "2026-11-29T11:55:54-06:00",
         "license": "https://pakin.lat/gana-gato/generador",
         "publisher": { "@type": "Organization", "name": "Pakin" },
         "creator": { "@type": "Person", "name": "Francisco Jaramillo" },
@@ -317,20 +317,16 @@
             </script>
         </div>
 
-        <!-- Gana Gato - análogo a Chispazo/Tris/Retro/Melate, sin filtros por ahora -->
-        <div id="resultados" data-sorteo="gana-gato" data-endpoint="/php/ganagato/gnrdr_gana_gato.php" data-limit="18"
-            data-total="390625" data-sorteo-label="Gana Gato" data-media="0" data-filtros="0"
+        <!-- Gana Gato - análogo a Chispazo, sin filtros por ahora -->
+        <div id="resultados" data-sorteo="gana-gato" data-sorteo-label="Gana Gato" data-total="390625"
+            data-endpoint="/php/ganagato/gnrdr_gana_gato.php" data-limit="18" data-media="0" data-filtros="0"
             class="contenedor-tabla text-center mx-auto mb-4 shadow-sm border rounded-3">
-
-            <!-- El Overlay de carga -->
             <div class="table-loader-overlay">
                 <div class="d-flex justify-content-center align-items-center gap-2 py-5">
                     <div class="spinner-border spinner-border-sm text-secondary" role="status" aria-hidden="true"></div>
                     <span class="fw-semibold text-secondary">Buscando jugadas...</span>
                 </div>
             </div>
-
-            <!-- Estructura fija, un solo tbody, sin segundo head -->
             <table class="table table-borderless table-hover tabla-ganagato tblres mb-0 align-middle text-center"
                 id="resultTable">
                 <thead>
@@ -349,23 +345,20 @@
             </table>
         </div>
 
-        <!-- Píldora con número de combinaciones, igual que los demás -->
-        <div id="generador-conteo" class="generador-conteo text-center mx-auto mb-3"></div>
+        <!-- CONTEO EXACTO: debajo de la tabla, arriba de los filtros - igual que Chispazo -->
+        <div id="generador-conteo" aria-live="polite"></div>
 
         <!-- Reservado para futuros filtros. Hoy vacío y oculto, cuando lleguen columnas solo se prende. -->
-        <div id="filtros-generador" class="filtros-generador mx-auto wrap-650" style="display:none;"></div>
+        <!-- Misma clase que Chispazo: mx-auto mb-3 wrap-650, sin clase extra -->
+        <div id="filtros-generador" class="mx-auto mb-3 wrap-650" style="display:none;">
+            <!-- <div class="text-center mt-3">
+                <button type="button" class="limpiar-filtros-btn" id="limpiar-filtros">Limpiar filtros</button>
+            </div> -->
+        </div>
 
-        <!-- Botón único Limpiar filtros - hoy oculto porque no hay filtros, queda listo para cuando lleguen -->
-        <!-- <div class="d-flex justify-content-center mb-3" style="display:none;">
-            <button type="button" class="btn btn-sm btn-outline-secondary" id="limpiar-filtros">Limpiar filtros</button>
-        </div> -->
-
-        <!-- BOTÓN GENERADOR -->
         <div id="historicoActions" class="mx-auto my-4 historico-actions wrap-650">
             <div class="d-flex justify-content-center mb-3">
-                <button class="btn btn-pakin shadow-sm" id="displayb" type="button">
-                    Generar Jugadas
-                </button>
+                <button class="btn btn-pakin shadow-sm" id="displayb" type="button">Generar Jugadas</button>
             </div>
         </div>
 
