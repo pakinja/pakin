@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="article:modified_time" content="2026-11-30T18:37:36-06:00" />
+    <meta property="article:modified_time" content="2026-11-30T18:49:11-06:00" />
 
     <!-- Preconnect -->
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
@@ -149,55 +149,151 @@
 
     <title>Tris Generador de Jugadas | Pakin</title>
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <!-- Favicons (mantiene compatibilidad total y cumple requisito >=48px de Google) -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
-    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
-    <meta name="msapplication-TileColor" content="#000000">
     <meta name="theme-color" content="#000000">
 
-
-    <!-- METADATOS JSON-LD -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://pakin.lat" },
-            { "@type": "ListItem", "position": 2, "name": "Generadores-Buscadores de Combinaciones para Chispazo, Tris, Melate Retro, Melate y Gana Gato | Pakin Ciencia de Datos", "item": "https://pakin.lat/generadores" },
-            { "@type": "ListItem", "position": 3, "name": "Generador-Buscador de Combinaciones para Tris | Pakin Ciencia de Datos", "item": "https://pakin.lat/tris-generador" }
-        ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Dataset",
-        "name": "Tris Base de Datos con Todas las Combinaciones",
-        "description": "Genera-Busca tus combinaciones para Tris en la base de datos con todas las combinaciones",
-        "url": "https://pakin.lat/tris/generador",
-        "datePublished": "2017-02-05T08:00:00-06:00",
-        "dateModified": "2026-11-30T18:37:36-06:00",
-        "license": "https://pakin.lat/tris/generador",
-        "publisher": { "@type": "Organization", "name": "Pakin" },
-        "creator": { "@type": "Person", "name": "Francisco Jaramillo" },
-        "keywords": "buscador tris, generador tris, buscador de combinaciones tris, generador de combinaciones tris, base de datos tris",
-        "citation": "Pakin Ciencia de Datos",
-        "includedInDataCatalog": { "@type": "DataCatalog", "name": "Tris Espacio Muestral" }
-    }
-    </script>
-
+    <!-- SEO Básico y Canónico -->
     <link rel="canonical" href="https://pakin.lat/tris/generador">
+    <link rel="alternate" hreflang="es-MX" href="https://pakin.lat/tris/generador">
+    <link rel="alternate" hreflang="es-US" href="https://pakin.lat/tris/generador">
+    <link rel="alternate" hreflang="x-default" href="https://pakin.lat/tris/generador">
     <meta name="description"
-        content="Busca tus jugadas para el sorteo Tris de Lotería Nacional a partir de la base de datos con todas las combinaciones posibles.">
-    <meta property="og:title" content="Buscador Generador de Combinaciones Tris">
+        content="Genera combinaciones al azar para Tris desde el espacio muestral con filtros de números primos y repetidos. Herramienta estadística gratuita.">
+    <meta name="author" content="Francisco Jaramillo A.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <!-- Open Graph / Redes Sociales -->
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:locale:alternate" content="es_US">
+    <meta property="og:site_name" content="Pakin">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pakin.lat/tris/generador">
-    <meta property="og:image" content="https://pakin.lat/images/pakin-buscadores.webp">
+    <meta property="og:title" content="Generador de Combinaciones Tris: Filtros Primos y Repetidos | Pakin">
     <meta property="og:description"
-        content="Busca a diario tus jugadas para el sorteo Tris de Lotería Nacional a partir de la base de datos con todas las combinaciones posibles.">
-    <meta name="author" content="Francisco Jaramillo A.">
+        content="Genera combinaciones al azar para Tris desde el espacio muestral con filtros de números primos y repetidos. Herramienta estadística gratuita.">
+    <meta property="og:image" content="https://pakin.lat/images/pakin-tris-generador.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+
+    <!-- Datos Estructurados Unificados (@graph) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pakin.lat/#organization",
+      "name": "Pakin",
+      "url": "https://pakin.lat/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pakin.lat/images/p2.png"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pakin.lat/#author",
+      "name": "Francisco Jaramillo"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pakin.lat/#website",
+      "url": "https://pakin.lat/",
+      "name": "Pakin",
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "inLanguage": "es-MX"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pakin.lat/tris/generador#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://pakin.lat/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tris",
+          "item": "https://pakin.lat/tris/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Generador",
+          "item": "https://pakin.lat/tris/generador"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pakin.lat/tris/generador#webpage",
+      "url": "https://pakin.lat/tris/generador",
+      "name": "Generador de Combinaciones Tris: Filtros Primos y Repetidos",
+      "description": "Genera tandas aleatorias de jugadas para Tris a partir del espacio muestral aplicando filtros por primos y repetidos.",
+      "isPartOf": { "@id": "https://pakin.lat/#website" },
+      "breadcrumb": { "@id": "https://pakin.lat/tris/generador#breadcrumb" },
+      "author": { "@id": "https://pakin.lat/#author" },
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://pakin.lat/images/pakin-tris-generador.png"
+      },
+      "datePublished": "2017-02-05T08:00:00-06:00",
+      "dateModified": "2026-11-30T18:49:11-06:00",
+      "inLanguage": "es-MX",
+      "mainEntity": { "@id": "https://pakin.lat/tris/generador#webapp" },
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Mexicanos en México",
+          "geographicArea": {
+            "@type": "Country",
+            "name": "MX"
+          }
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "Mexicanos en Estados Unidos",
+          "geographicArea": {
+            "@type": "Country",
+            "name": "US"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://pakin.lat/tris/generador#webapp",
+      "name": "Generador de Jugadas Tris con Filtros Estadísticos",
+      "description": "Aplicación web que extrae jugadas al azar de la base del espacio muestral de Tris según filtros de números primos y repetidos.",
+      "url": "https://pakin.lat/tris/generador",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "browserRequirements": "Requiere JavaScript y navegador web moderno",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "MXN"
+      },
+      "author": { "@id": "https://pakin.lat/#author" },
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "inLanguage": "es-MX"
+    }
+  ]
+}
+</script>
 
     <style>
         #pakin-ticker-silo {
