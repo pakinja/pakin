@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="article:modified_time" content="2026-11-29T22:59:56-06:00" />
+    <meta property="article:modified_time" content="2026-12-02T18:12:23-06:00" />
 
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
     <link rel="preconnect" href="https://googleads.g.doubleclick.net" crossorigin>
@@ -27,58 +27,121 @@
 
     <title>Melate Resultados Históricos y Analítica | Pakin</title>
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <!-- Favicons (mantiene compatibilidad total y cumple requisito >=48px de Google) -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
-    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
-    <meta name="msapplication-TileColor" content="#000000">
     <meta name="theme-color" content="#000000">
 
-
-
-    <!-- METADATOS JSON-LD -->
-    <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.pakin.lat" },
-            { "@type": "ListItem", "position": 2, "name": "Melate Resultados Históricos y Analítica | Pakin Ciencia de Datos", "item": "https://www.pakin.lat/melate" }
-          ]
-        }
-    </script>
-    <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Melate Resultados de Hoy, Histórico y Analítica",
-          "image": "https://www.pakin.lat/images/pakin-melate-revancha-revanchita-mobile.webp",
-          "datePublished": "2017-01-01T11:11:00-06:00",
-          "dateModified": "2026-11-29T22:59:56-06:00",
-          "author": { "@type": "Person", "name": "Francisco Jaramillo", "url": "https://www.linkedin.com/in/fjaramilloa/" },
-          "publisher": { "@type": "Organization", "name": "Pakin", "logo": { "@type": "ImageObject", "url": "https://www.pakin.lat/images/p2.webp" } },
-          "description": "Melate números frecuentes, estadística de números primos, repetidos, alertas y tiempos de aparición. Actualización 30 minutos después de cada sorteo.",
-          "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.pakin.lat/melate/" },
-          "articleBody": "",
-          "keywords": ["melate", "melate resultados", "melate histórico", "números frecuentes", "números atrasados", "números repetidos", "números primos", "números calientes", "números fríos", "tiempos de aparición"],
-          "audience": [
-              { "@type": "Audience", "audienceType": "Mexicanos en México", "geographicArea": "MX" },
-              { "@type": "Audience", "audienceType": "Mexicanos en Estados Unidos", "geographicArea": "US" }
-          ]
-        }
-    </script>
-
-    <link rel="canonical" href="https://www.pakin.lat/melate/">
+    <!-- SEO Básico y Canónico -->
+    <link rel="canonical" href="https://pakin.lat/melate/">
     <meta name="description"
-        content="Resultados históricos, estadística, análitica, gráficos y herramientas sobre el sorteo Melate. ¡Empodérate a diario!">
-    <meta property="og:title" content="Ciencia de Datos y Herramientas Sobre Sorteo Melate">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.pakin.lat/melate/">
-    <meta property="og:image" content="https://www.pakin.lat/images/pakin-melate-revancha-revanchita.webp">
-    <meta property="og:description"
-        content="Resultados históricos, estadística, análitica, gráficos y herramientas sobre el sorteo Melate. ¡Empodérate a diario!">
+        content="Resultados de hoy, histórico completo, estadística y análisis del sorteo Melate (miércoles, viernes y domingo) de la Lotería Nacional. Actualizado tras cada sorteo.">
     <meta name="author" content="Francisco Jaramillo A.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <!-- Open Graph / Redes Sociales -->
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:locale:alternate" content="es_US">
+    <meta property="og:site_name" content="Pakin">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pakin.lat/melate/">
+    <meta property="og:title" content="Melate: Resultados de Hoy, Histórico y Analítica | Pakin">
+    <meta property="og:description"
+        content="Resultados de hoy, histórico completo, estadística y análisis del sorteo Melate (miércoles, viernes y domingo) de la Lotería Nacional. Actualizado tras cada sorteo.">
+    <meta property="og:image" content="https://pakin.lat/images/pakin-melate-analitica.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Datos Estructurados Unificados (@graph) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pakin.lat/#organization",
+      "name": "Pakin",
+      "url": "https://pakin.lat/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pakin.lat/images/p2.png"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pakin.lat/#author",
+      "name": "Francisco Jaramillo"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pakin.lat/#website",
+      "url": "https://pakin.lat/",
+      "name": "Pakin",
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "inLanguage": "es-MX"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pakin.lat/melate/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://pakin.lat/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Melate",
+          "item": "https://pakin.lat/melate/"
+        }
+      ]
+    },
+    {
+      "@type": ["WebPage", "CollectionPage"],
+      "@id": "https://pakin.lat/melate/#webpage",
+      "url": "https://pakin.lat/melate/",
+      "name": "Melate: Resultados de Hoy, Histórico y Analítica",
+      "description": "Resultados, estadística, gráficos y análisis del sorteo Melate de la Lotería Nacional de México (sorteos miércoles, viernes y domingo), actualizado tras cada sorteo.",
+      "isPartOf": { "@id": "https://pakin.lat/#website" },
+      "breadcrumb": { "@id": "https://pakin.lat/melate/#breadcrumb" },
+      "author": { "@id": "https://pakin.lat/#author" },
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://pakin.lat/images/pakin-melate-analitica.png"
+      },
+      "datePublished": "2017-01-01T11:11:00-06:00",
+      "dateModified": "2026-12-02T18:12:23-06:00",
+      "inLanguage": "es-MX",
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Mexicanos en México",
+          "geographicArea": {
+            "@type": "Country",
+            "name": "MX"
+          }
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "Mexicanos en Estados Unidos",
+          "geographicArea": {
+            "@type": "Country",
+            "name": "US"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
     <style>
         #pakin-ticker-silo {
