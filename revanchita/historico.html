@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="article:modified_time" content="2026-12-03T20:39:30-06:00" />
+    <meta property="article:modified_time" content="2026-12-03T20:46:21-06:00" />
 
     <!-- Preconnect  -->
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
@@ -33,55 +33,171 @@
 
     <title>Revanchita Histórico Pakin | Consulta o Descarga</title>
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <!-- Favicons (mantiene compatibilidad total y cumple requisito >=48px de Google) -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
-    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
-    <meta name="msapplication-TileColor" content="#000000">
     <meta name="theme-color" content="#000000">
 
-
-    <!-- METADATOS JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://pakin.lat" },
-        { "@type": "ListItem", "position": 2, "name": "Resultados Históricos Chispazo, Tris, Melate Retro, Melate, Gana Gato, Revancha y Revanchita | Pakin Ciencia de Datos", "item": "https://pakin.lat/resultados-historicos-completos" },
-        { "@type": "ListItem", "position": 3, "name": "Revanchita Resultados Históricos | Pakin Ciencia de Datos", "item": "https://pakin.lat/revanchita/historico" }
-      ]
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Dataset",
-      "name": "Revanchita Resultados Históricos",
-      "description": "Consulta, revisa y descarga el histórico completo de Revanchita",
-      "url": "https://pakin.lat/revanchita/historico",
-      "datePublished": "2017-02-05T08:00:00-06:00",
-      "dateModified": "2026-12-03T20:39:30-06:00",
-      "license": "https://www.loterianacional.gob.mx/DatosAbiertos/DatosAbiertos",
-      "publisher": { "@type": "Organization", "name": "Pakin" },
-      "creator": { "@type": "Person", "name": "Francisco Jaramillo" },
-      "keywords": "resultados revanchita, histórico revanchita, resultados de revanchita de hoy, histórico revanchita descarga, revanchita resultados",
-      "citation": "Datos abiertos Lotería Nacional",
-      "includedInDataCatalog": { "@type": "DataCatalog", "name": "Revanchita Resultados Históricos" }
-    }
-    </script>
-
+    <!-- SEO Básico y Canónico -->
     <link rel="canonical" href="https://pakin.lat/revanchita/historico">
-    <meta name="description" content="Resultados Revanchita de Hoy e Histórico Completo - Pakin Ciencia de Datos">
-    <meta property="og:title" content="Revanchita Resultados Históricos Completos. Consulta, Analiza y Descarga">
+    <link rel="alternate" hreflang="es-MX" href="https://pakin.lat/revanchita/historico">
+    <link rel="alternate" hreflang="es-US" href="https://pakin.lat/revanchita/historico">
+    <link rel="alternate" hreflang="x-default" href="https://pakin.lat/revanchita/historico">
+    <meta name="description"
+        content="Consulta y descarga el histórico completo de resultados de Revanchita (miércoles, viernes y domingo) desde su inicio hasta hoy. Base de datos actualizada tras cada sorteo.">
+    <meta name="author" content="Francisco Jaramillo A.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <!-- Open Graph / Redes Sociales -->
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:locale:alternate" content="es_US">
+    <meta property="og:site_name" content="Pakin">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pakin.lat/revanchita/historico">
-    <meta property="og:image" content="https://pakin.lat/images/pakin-historicos.webp">
+    <meta property="og:title" content="Revanchita: Resultados Históricos Completos y Descarga | Pakin">
     <meta property="og:description"
-        content="Resultados Revanchita de Hoy e Histórico Completo - Pakin Ciencia de Datos">
-    <meta name="author" content="Francisco Jaramillo A.">
+        content="Consulta y descarga el histórico completo de resultados de Revanchita (miércoles, viernes y domingo) desde su inicio hasta hoy. Base de datos actualizada tras cada sorteo.">
+    <meta property="og:image" content="https://pakin.lat/images/pakin-revanchita-historico.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Datos Estructurados Unificados (@graph) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pakin.lat/#organization",
+      "name": "Pakin",
+      "url": "https://pakin.lat/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pakin.lat/images/p2.png"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pakin.lat/#author",
+      "name": "Francisco Jaramillo"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pakin.lat/#website",
+      "url": "https://pakin.lat/",
+      "name": "Pakin",
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "inLanguage": "es-MX"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pakin.lat/revanchita/historico#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://pakin.lat/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Revanchita",
+          "item": "https://pakin.lat/revanchita/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Histórico",
+          "item": "https://pakin.lat/revanchita/historico"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pakin.lat/revanchita/historico#webpage",
+      "url": "https://pakin.lat/revanchita/historico",
+      "name": "Revanchita: Resultados Históricos Completos y Descarga",
+      "description": "Consulta, filtra y descarga la base de datos histórica completa del sorteo Revanchita de la Lotería Nacional de México.",
+      "isPartOf": { "@id": "https://pakin.lat/#website" },
+      "breadcrumb": { "@id": "https://pakin.lat/revanchita/historico#breadcrumb" },
+      "author": { "@id": "https://pakin.lat/#author" },
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://pakin.lat/images/pakin-revanchita-historico.png"
+      },
+      "datePublished": "2017-02-05T08:00:00-06:00",
+      "dateModified": "2026-12-03T20:46:21-06:00",
+      "inLanguage": "es-MX",
+      "mainEntity": { "@id": "https://pakin.lat/revanchita/historico#dataset" }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://pakin.lat/revanchita/historico#dataset",
+      "name": "Histórico Completo de Resultados del Sorteo Revanchita (Lotería Nacional)",
+      "description": "Serie histórica completa de todos los sorteos de Revanchita (miércoles, viernes y domingo) de la Lotería Nacional de México, con fecha, número de sorteo y combinaciones ganadoras disponibles para consulta y descarga gratuita.",
+      "url": "https://pakin.lat/revanchita/historico",
+      "datePublished": "2017-02-05T08:00:00-06:00",
+      "dateModified": "2026-12-03T20:46:21-06:00",
+      "isAccessibleForFree": true,
+      "license": "https://www.loterianacional.gob.mx/DatosAbiertos/DatosAbiertos",
+      "citation": "Datos Abiertos de la Lotería Nacional de México",
+      "temporalCoverage": "2010/..",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "México"
+      },
+      "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "Históricos de Sorteos Lotería Nacional - Pakin",
+        "url": "https://pakin.lat/historicos/"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Histórico Revanchita (CSV)",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/pakinja/pakin/refs/heads/master/Revanchita.csv"
+        }
+      ],
+      "creator": { "@id": "https://pakin.lat/#author" },
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "keywords": [
+        "resultados revanchita",
+        "histórico revanchita",
+        "descargar histórico revanchita",
+        "resultados de revanchita de hoy",
+        "base de datos revanchita"
+      ],
+      "inLanguage": "es-MX",
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Mexicanos en México",
+          "geographicArea": {
+            "@type": "Country",
+            "name": "MX"
+          }
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "Mexicanos en Estados Unidos",
+          "geographicArea": {
+            "@type": "Country",
+            "name": "US"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
     <style>
         #pakin-ticker-silo {
