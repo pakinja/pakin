@@ -19,100 +19,129 @@
     crossorigin="anonymous"></script>
 
   <title>
-    Pakin | Datos y Analítica Más Completa de Sorteos
+    Pakin | Datos, Analítica y Herramientas sobre Sorteos
   </title>
 
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <!-- Favicons (mantiene compatibilidad total y cumple requisito >=48px de Google) -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
-  <meta name="msapplication-TileColor" content="#000000">
   <meta name="theme-color" content="#000000">
 
+  <!-- Verificación Search Console -->
+  <meta name="google-site-verification" content="Ys2pTcKmU9Amv0nsd2mSetG51aUJ-0xLhbCoMitDB7w">
 
+  <!-- SEO Básico y Canónico -->
+  <link rel="canonical" href="https://pakin.lat/">
+  <meta name="description"
+    content="Resultados de hoy, históricos, estadística, verificadores y generadores para sorteos de la Lotería Nacional: Chispazo, Tris, Melate, Melate Retro, Revancha, Revanchita y Gana Gato.">
+  <meta name="author" content="Francisco Jaramillo A.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="es_US">
+  <meta property="og:site_name" content="Pakin">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pakin.lat/">
+  <meta property="og:title" content="Pakin: Resultados, Estadística y Herramientas de Lotería Nacional">
+  <meta property="og:description"
+    content="Resultados de hoy, históricos, estadística, verificadores y generadores para sorteos de la Lotería Nacional: Chispazo, Tris, Melate, Melate Retro, Revancha, Revanchita y Gana Gato.">
+  <meta property="og:image" content="https://pakin.lat/images/pakin-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Datos Estructurados Unificados (@graph) -->
   <script type="application/ld+json">
-   {
-		  "@context": "https://schema.org",
-		  "@type": "Organization",
-		  "name": "Pakin",
-		  "url": "https://pakin.lat",
-		  "logo": "https://pakin.lat/images/p2.webp",
-		  "description": "Pakin es una plataforma dedicada a proporcionar análisis, datos y resultados de sorteos de lotería.",
-		  "sameAs": [
-		    "https://twitter.com/pakinlat",
-		    "https://www.facebook.com/pakinloteria",
-		    "https://twitter.com/pakinlat"
-		  ],
-		  "contactPoint": {
-		    "@type": "ContactPoint",
-		    "email": "contacto@pakin.lat",
-		    "contactType": "email"
-		  },
-		  "address": {
-		    "@type": "PostalAddress",
-		    "streetAddress": "Manuel M C",
-		    "addressLocality": "CDMX",
-		    "addressRegion": "Estado",
-		    "postalCode": "06470",
-		    "addressCountry": "México"
-		  }
-		}
-  </script>
-  <script type="application/ld+json">
-   {
-	      "@context": "https://schema.org",
-	      "@type": "webPage",
-	      "headline": "Datos, Resultados, Analítica y Herramientas Sobre los Sorteos de Lotería Nacional",
-	      "image": [
-		"https://pakin.lat/images/pakin.webp",
-		"https://pakin.lat/images/p2.svg",
-		"https://pakin.lat/images/pakin-historicos.svg"
-	       ],
-	      "datePublished": "2017-02-05T08:00:00-06:00",
-	      "dateModified": "2026-04-06T11:39:11-06:00",
-	      "keywords": ["chispazo", "tris", "melate", "melate retro", "gana gato", "revancha", "revanchita", "sorteo mayor", "powerball", "megamillions", "resultados de hoy", "verificador de jugadas", "historicos"],
-	      "author": [{
-		  "@type": "Person",
-		  "name": "Francisco Jaramillo",
-		  "url": "https://www.linkedin.com/in/fjaramilloa/"
-		}],
-		"audience": [
-	  {
-		"@type": "Audience",
-		"audienceType": "Mexicanos en México",
-		"geographicArea": "MX"
-	  },
-	  {
-		"@type": "Audience",
-		"audienceType": "Mexicanos en Estados Unidos",
-		"geographicArea": "US"
-	  },
-	 {
-    "@type": "Audience",
-    "audienceType": "Mexicanos en Canadá",
-    "geographicArea": "CA"
-  	},
-	{
-		"@type": "Audience",
-		"audienceType": "Mexicanos en España",
-		"geographicArea": "ES"
-	}	
-	]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pakin.lat/#organization",
+      "name": "Pakin",
+      "url": "https://pakin.lat/",
+      "description": "Plataforma de ciencia de datos, análisis estadístico, resultados históricos y herramientas para sorteos de la Lotería Nacional.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pakin.lat/images/p2.png"
+      },
+      "sameAs": [
+        "https://twitter.com/pakinlat",
+        "https://www.facebook.com/pakinloteria"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "contacto@pakin.lat",
+        "contactType": "customer support"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Manuel M. Contreras",
+        "addressLocality": "Ciudad de México",
+        "addressRegion": "CDMX",
+        "postalCode": "06470",
+        "addressCountry": "MX"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pakin.lat/#author",
+      "name": "Francisco Jaramillo",
+      "url": "https://www.linkedin.com/in/fjaramilloa/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pakin.lat/#website",
+      "url": "https://pakin.lat/",
+      "name": "Pakin",
+      "description": "Resultados, históricos, estadística, verificadores y generadores para sorteos de la Lotería Nacional.",
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "inLanguage": "es-MX"
+    },
+    {
+      "@type": ["WebPage", "CollectionPage"],
+      "@id": "https://pakin.lat/#webpage",
+      "url": "https://pakin.lat/",
+      "name": "Pakin: Resultados, Estadística y Herramientas de Lotería Nacional",
+      "description": "Portal de ciencia de datos, resultados históricos, análisis estadístico, verificadores y generadores para sorteos de la Lotería Nacional de México.",
+      "isPartOf": { "@id": "https://pakin.lat/#website" },
+      "about": { "@id": "https://pakin.lat/#organization" },
+      "author": { "@id": "https://pakin.lat/#author" },
+      "publisher": { "@id": "https://pakin.lat/#organization" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://pakin.lat/images/pakin-home.png"
+      },
+      "datePublished": "2017-02-05T08:00:00-06:00",
+      "dateModified": "2026-04-06T11:39:11-06:00",
+      "inLanguage": "es-MX",
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Mexicanos en México",
+          "geographicArea": {
+            "@type": "Country",
+            "name": "MX"
+          }
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "Mexicanos en Estados Unidos",
+          "geographicArea": {
+            "@type": "Country",
+            "name": "US"
+          }
+        }
+      ]
     }
-  </script>
-
-  <link href="https://pakin.lat" rel="canonical" />
-  <meta content="Ys2pTcKmU9Amv0nsd2mSetG51aUJ-0xLhbCoMitDB7w" name="google-site-verification" />
-  <meta content="Datos, Resultados, Analítica y Herramientas Sobre los Sorteos de Lotería Nacional"
-    name="description" />
-  <meta content="Ciencia de Datos Sobre los Sorteos de Lotería Más Populares del Mundo" property="og:title" />
-  <meta content="article" property="og:type" />
-  <meta content="https://pakin.lat" property="og:url" />
-  <meta content="https://pakin.lat/images/pakin-logo2.png" property="og:image" />
-  <meta content="Datos, Resultados, Analítica y Herramientas Sobre los Sorteos de Lotería Nacional"
-    property="og:description" />
-  <meta content="Francisco Jaramillo A." name="author" />
+  ]
+}
+</script>
 
 </head>
 
